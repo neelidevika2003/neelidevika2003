@@ -2,7 +2,7 @@
 
 ### Python backend & generative AI engineering
 
-Bengaluru, India · [Email](mailto:devi2026n@gmail.com)
+Bengaluru, India · [Portfolio](https://neelidevika2003.github.io/) · [Email](mailto:devi2026n@gmail.com)
 
 I work on backend services, document retrieval and agent workflows. My experience includes FastAPI services, Azure OpenAI integrations, Azure AI Search, and product and order search with ADK.
 
