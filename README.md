@@ -1,4 +1,4 @@
-<a href="https://neelidevika2003.github.io/"><img src="assets/banner.png" alt="Neeli Devika — Python, retrieval and agents. Engineering with intent." width="100%"></a>
+<a href="https://neelidevika2003.github.io/"><img src="assets/banner.gif" alt="Neeli Devika — Python, retrieval and agents. Engineering with intent." width="100%"></a>
 
 <p align="center">
 <a href="https://neelidevika2003.github.io/"><strong>Explore my portfolio</strong></a> &nbsp; · &nbsp;
